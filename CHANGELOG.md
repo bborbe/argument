@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v2.13.15
 
 - chore: update Go to 1.27.5 and github.com/bborbe/errors to v1.7.2, github.com/bborbe/time to v1.27.31, github.com/onsi/ginkgo/v2 to v2.35.0
 

@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v2.13.16
 
 - chore: update github.com/bborbe/errors to v1.7.3, github.com/bborbe/time to v1.27.32, github.com/onsi/gomega to v1.45.0
 

@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v2.13.17
 
 - chore: update github.com/bborbe/errors to v1.7.5, github.com/bborbe/time to v1.27.33
 
